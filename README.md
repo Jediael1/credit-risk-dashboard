@@ -1,5 +1,7 @@
 # Credit Risk Dashboard
 
+🚀 **[Launch the Live Dashboard](https://credit-risk-dashboard-0.streamlit.app)**
+
 An interactive credit risk analysis and machine learning dashboard built with **Python**, **Streamlit**, and **Scikit-learn**.
 
 This project explores customer credit data, investigates statistical relationships, and develops machine learning models to predict credit scores and loan defaults.
